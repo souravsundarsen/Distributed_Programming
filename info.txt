@@ -1,0 +1,8 @@
+Critical Section (Source code, output)
+Multithreading 
+Client & Server in centralized environment
+Centralized Distributed environment
+Remote procedure call
+
+Publish/Subscribe model
+Reliable queuing model
